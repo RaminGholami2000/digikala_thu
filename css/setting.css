@@ -1,0 +1,30 @@
+@font-face {
+  font-family: karimFont;
+  src: url("../font/iranyekanwebregular.b95439c1.b95439c1.woff");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: karimFont;
+}
+:root {
+  --gray-color-100: #f0f0f1;
+  --gray-color-150:#e0e0e2;
+  --gray-color-200: #a1a3a8;
+  --gray-color-300: #424750;
+  --dark-color-50:#3f4064;
+  --dark-color-100: #0c0c0c;
+  --orange-color-50:rgba(245,127,23,0.07);
+  --orange-color-100:#f57f17;
+}
+svg{
+  fill: inherit !important;
+  stroke: inherit !important;
+}
+.divider {
+  width: 1px;
+  height: 24px;
+  background-color: var(--gray-color-150);
+  margin: 0px 8px;
+}
